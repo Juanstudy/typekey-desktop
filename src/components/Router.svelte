@@ -1,26 +1,23 @@
 <script lang="ts">
-  import type { ScreenName } from "$lib/types";
-  import { uiStore } from "$stores/ui";
-
-  // Placeholder screens — implemented in Phase 4
-  function MenuPlaceholder() { return "Menu Screen"; }
-  function GamePlaceholder() { return "Game Screen"; }
-  function ResultsPlaceholder() { return "Results Screen"; }
-  function HistoryPlaceholder() { return "History Screen"; }
-  function HistoryDetailPlaceholder() { return "History Detail Screen"; }
-  function SettingsPlaceholder() { return "Settings Screen"; }
+  import { uiStore } from "$stores/index";
+  import Menu from "./Menu.svelte";
+  import Game from "./Game.svelte";
+  import Results from "./Results.svelte";
+  import History from "./History.svelte";
+  import HistoryDetail from "./HistoryDetail.svelte";
+  import Settings from "./Settings.svelte";
 </script>
 
 {#if $uiStore.currentScreen === "menu"}
-  <p>{MenuPlaceholder()}</p>
+  <Menu />
 {:else if $uiStore.currentScreen === "game"}
-  <p>{GamePlaceholder()}</p>
+  <Game />
 {:else if $uiStore.currentScreen === "results"}
-  <p>{ResultsPlaceholder()}</p>
+  <Results />
 {:else if $uiStore.currentScreen === "history"}
-  <p>{HistoryPlaceholder()}</p>
+  <History />
 {:else if $uiStore.currentScreen === "history-detail"}
-  <p>{HistoryDetailPlaceholder()}</p>
-{:else}
-  <p>{SettingsPlaceholder()}</p>
+  <HistoryDetail />
+{:else if $uiStore.currentScreen === "settings"}
+  <Settings />
 {/if}

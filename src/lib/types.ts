@@ -80,7 +80,8 @@ export type ScreenName =
   | "game"
   | "results"
   | "history"
-  | "history-detail";
+  | "history-detail"
+  | "settings";
 
 export interface SessionResult {
   wpm: number;

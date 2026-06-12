@@ -1,2 +1,2 @@
-[install]
-peer = false
+[test]
+exclude = ["src/**/*.vitest.test.ts"]

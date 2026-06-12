@@ -48,30 +48,30 @@ Chain strategy: feature-branch-chain
 
 ## Phase 4: Screens
 
-- [ ] 4.1 Create `App.svelte` + `Router.svelte` (reactive switch)
-- [ ] 4.2 Create `MenuScreen.svelte` — mode + options + start
-- [ ] 4.3 Create `GameScreen.svelte` + `WordDisplay.svelte`
-- [ ] 4.4 Implement keyboard handler (keydown, modifiers, IME)
-- [ ] 4.5 Create `ResultsScreen.svelte` — stats
-- [ ] 4.6 Create `HistoryScreen.svelte` — paginated list
-- [ ] 4.7 Create `HistoryDetailScreen.svelte`
-- [ ] 4.8 Create `SettingsScreen.svelte` — all controls
-- [ ] 4.9 Create `components.css`
-- [ ] 4.10 Write component tests (vitest + testing-library)
+- [x] 4.1 Create `App.svelte` + `Router.svelte` (reactive switch)
+- [x] 4.2 Create `MenuScreen.svelte` — mode + options + start
+- [x] 4.3 Create `GameScreen.svelte` + `WordDisplay.svelte`
+- [x] 4.4 Implement keyboard handler (keydown, modifiers, IME)
+- [x] 4.5 Create `ResultsScreen.svelte` — stats
+- [x] 4.6 Create `HistoryScreen.svelte` — paginated list
+- [x] 4.7 Create `HistoryDetailScreen.svelte`
+- [x] 4.8 Create `SettingsScreen.svelte` — all controls
+- [x] 4.9 Create `components.css`
+- [x] 4.10 Write component tests (vitest + testing-library)
 
 ## Phase 5: Charts & Polish
 
-- [ ] 5.1 Create `WpmChart.svelte` — Layercake line chart
-- [ ] 5.2 Add hover tooltips
-- [ ] 5.3 Implement `data-theme` switching
-- [ ] 5.4 Integrate auto-updater (plugin-updater + latest.json)
-- [ ] 5.5 Add keystroke sound effects (optional)
-- [ ] 5.6 Add ARIA labels + focus management
+- [x] 5.1 Create `WpmChart.svelte` — Layercake line chart
+- [x] 5.2 Add hover tooltips
+- [x] 5.3 Implement `data-theme` switching
+- [x] 5.4 Integrate auto-updater (plugin-updater + latest.json)
+- [x] 5.5 Add keystroke sound effects (optional)
+- [x] 5.6 Add ARIA labels + focus management
 
 ## Phase 6: Build & Release
 
-- [ ] 6.1 Configure Cargo.toml (plugin-sql, plugin-updater)
-- [ ] 6.2 Create GitHub Actions CI (tauri-action + tests)
-- [ ] 6.3 Configure auto-updater signing keypair
-- [ ] 6.4 Write `generate-latest-json.ts` for releases
-- [ ] 6.5 Platform packaging (AppImage, DMG, NSIS)
+- [x] 6.1 Configure Cargo.toml (plugin-sql, plugin-updater)
+- [x] 6.2 Create GitHub Actions CI (tauri-action + tests)
+- [x] 6.3 Configure auto-updater signing keypair
+- [x] 6.4 Write `generate-latest-json.ts` for releases
+- [x] 6.5 Platform packaging (AppImage, DMG, NSIS)
