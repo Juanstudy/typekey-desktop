@@ -115,11 +115,11 @@ export function createDbAdapter(db: SqlDatabase): DbAdapter {
         data.quoteLength ?? null,
       ]
     );
-    const rows = await db.select<{ last_insert_rowid: number }>(
-      "SELECT last_insert_rowid()"
+    const rows = await db.select<{ id: number }>(
+      "SELECT last_insert_rowid() as id"
     );
     const first = rows[0];
-    return first ? first.last_insert_rowid : 0;
+    return first ? first.id : 0;
   }
 
   async function getSessions(

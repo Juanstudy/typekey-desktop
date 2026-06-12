@@ -119,7 +119,7 @@ describe("DbAdapter", () => {
       mockDb.select = async <T>(sql: string, params?: unknown[]): Promise<T[]> => {
         mockDb.calls.push({ sql: sql.trim(), params: params ?? [] });
         if (sql.includes("last_insert_rowid")) {
-          return [{ last_insert_rowid: 1 } as unknown as T];
+          return [{ id: 1 } as unknown as T];
         }
         return [];
       };
