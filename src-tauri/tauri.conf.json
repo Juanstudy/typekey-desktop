@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/nicegui/nicegui/main/tauri-schema.json",
-  "productName": "TypeKey",
+  "productName": "TypeKey Desktop",
   "version": "1.0.0",
-  "identifier": "com.typekey.app",
+  "identifier": "com.juanstudy.typekey-desktop",
   "build": {
     "frontendDist": "../dist",
     "devUrl": "http://localhost:1420",
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "TypeKey",
+        "title": "TypeKey Desktop",
         "width": 1200,
         "height": 800,
         "minWidth": 800,
@@ -34,6 +34,34 @@
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "linux": {
+      "deb": {
+        "depends": []
+      },
+      "appimage": {
+        "bundleMediaFramework": true
+      }
+    },
+    "macOS": {
+      "frameworks": [],
+      "minimumSystemVersion": "10.15",
+      "signing": {
+        "identifier": "com.juanstudy.typekey-desktop"
+      }
+    },
+    "windows": {
+      "certificateThumbprint": null,
+      "digestAlgorithm": "sha256",
+      "timestampUrl": ""
+    }
+  },
+  "plugins": {
+    "updater": {
+      "endpoints": [
+        "https://github.com/juan-arch/typekey-desktop/releases/latest/download/latest.json"
+      ],
+      "pubkey": ""
+    }
   }
 }
