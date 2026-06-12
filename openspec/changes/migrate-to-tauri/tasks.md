@@ -41,10 +41,10 @@ Chain strategy: feature-branch-chain
 
 ## Phase 3: Data Layer
 
-- [ ] 3.1 Rewrite `db.ts` for plugin-sql positional params
-- [ ] 3.2 Copy `wordlists.ts` + `quotes.ts` + data JSON files
-- [ ] 3.3 Create `settings.ts` — JSON file persistence
-- [ ] 3.4 Write DB integration tests (CRUD, aggregates, pagination)
+- [x] 3.1 Rewrite `db.ts` for plugin-sql positional params
+- [x] 3.2 Copy `wordlists.ts` + `quotes.ts` + data JSON files
+- [x] 3.3 Create `settings.ts` — JSON file persistence
+- [x] 3.4 Write DB integration tests (CRUD, aggregates, pagination)
 
 ## Phase 4: Screens
 
